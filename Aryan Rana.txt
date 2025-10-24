@@ -1,0 +1,59 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+    string name;
+    int score = 0;
+    char choice;
+
+    cout << "===== Welcome to the Quiz Game! =====" << endl;
+    cout << "Enter your name: ";
+    getline(cin, name);
+    cout << "\nHello, " << name << "! Let's start the quiz.\n\n";
+
+    cout << "Q1. What is the capital of France?\n";
+    cout << "a) Berlin\nb) Madrid\nc) Paris\nd) Rome\n";
+    cout << "Your answer: ";
+    cin >> choice;
+    if (choice == 'c' || choice == 'C') {
+        cout << "Correct!\n";
+        score++;
+    } else {
+        cout << "Wrong! The correct answer is c) Paris.\n";
+    }
+
+    cout << "\nQ2. Which data type is used to create a variable that should store text?\n";
+    cout << "a) string\nb) int\nc) char\nd) float\n";
+    cout << "Your answer: ";
+    cin >> choice;
+    if (choice == 'a' || choice == 'A') {
+        cout << "Correct!\n";
+        score++;
+    } else {
+        cout << "Wrong! The correct answer is a) string.\n";
+    }
+
+    cout << "\nQ3. Who developed the C++ programming language?\n";
+    cout << "a) Dennis Ritchie\nb) Bjarne Stroustrup\nc) James Gosling\nd) Guido van Rossum\n";
+    cout << "Your answer: ";
+    cin >> choice;
+    if (choice == 'b' || choice == 'B') {
+        cout << "Correct!\n";
+        score++;
+    } else {
+        cout << "Wrong! The correct answer is b) Bjarne Stroustrup.\n";
+    }
+
+    cout << "\n===== Quiz Over! =====\n";
+    cout << "Your total score is: " << score << "/3\n";
+
+    if (score == 3)
+        cout << "Excellent job, " << name << "! 🎉\n";
+    else if (score == 2)
+        cout << "Good work, " << name << "! 👍\n";
+    else
+        cout << "Better luck next time, " << name << "! 💪\n";
+
+    return 0;
+}
